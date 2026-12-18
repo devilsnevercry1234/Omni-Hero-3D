@@ -1,0 +1,6 @@
+{
+  "name": "Omni Hero 3D",
+  "description": "3D alien transformation action game spanning Classic through Omniverse with custom 10-alien playlists, synthesized character voices, 200 achievements, and an interactive 3D museum.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
